@@ -1,0 +1,6 @@
+city,country,temperature_c,feels_like_c,humidity_pct,weather_condition,weather_description,wind_speed_mps,retrieved_at_utc
+Lagos,NG,27.72,31.14,78,Rain,light rain,3.71,2026-07-14 12:11:43
+Abuja,NG,26.4,26.4,76,Rain,light rain,1.7,2026-07-14 12:11:43
+Kano,NG,34.45,35.18,36,Clouds,overcast clouds,1.79,2026-07-14 12:11:43
+Port Harcourt,NG,27.76,30.58,73,Rain,moderate rain,4.38,2026-07-14 12:11:43
+Enugu,NG,27.35,30.31,78,Rain,light rain,2.28,2026-07-14 12:11:43
